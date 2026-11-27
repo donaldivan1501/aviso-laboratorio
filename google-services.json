@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527900976536",
+    "project_id": "mosqueda-vallejos-donald",
+    "storage_bucket": "mosqueda-vallejos-donald.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527900976536:android:d6646242e09ee784bdf7ed",
+        "android_client_info": {
+          "package_name": "pe.edu.pam.mosquedavallejos.pushlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2h8bQwOIda51NHVlBHkaBsoMGlC4ohL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
